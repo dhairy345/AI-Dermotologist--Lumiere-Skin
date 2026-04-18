@@ -1,0 +1,13 @@
+:root {
+  --color-sage: #DAE5D0;
+  --color-cream: #FDFBF7;
+  --color-clay: #A0937D;
+  --color-soft-black: #2C2C2C;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-soft-black);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
